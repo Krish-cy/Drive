@@ -14,3 +14,7 @@ export const put_folder_validation=zod.object({
     name:zod.string(),
     existing_name:zod.string()
 })
+export const file_rename=zod.object({
+    id:zod.string(),
+    FileName:zod.string()
+})
