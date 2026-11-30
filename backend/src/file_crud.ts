@@ -5,7 +5,7 @@ const route = express.Router();
 
 
 route.get("/file", async (req, res) => {
-    const id = req.query.id;
+    const id = req.query.id as string;
     if (!id) {
         return res.status(403).json({
             success: false,
