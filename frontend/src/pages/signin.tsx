@@ -1,15 +1,22 @@
+import { Button } from "@/component/button";
+
+
+
 export default function Signin(){
+    function ondone(){
+
+    }
     return(
         <>
-        <div>
         <h2>Drive</h2>
-        <h4>Signin</h4>
-        <h5>Email</h5>
+        <h4>Signup</h4>
+        <h5>Email <br/>
         <input placeholder="email..."/>
-        <h5>Password</h5>
+        </h5>
+        <h5>Password <br/>
         <input placeholder="Password"/>
-        {/* <button onClick={}>submit</button> */}
-        </div>
+        </h5>
+        <Button clickfunction={ondone}/>
         </>
     )
 }
